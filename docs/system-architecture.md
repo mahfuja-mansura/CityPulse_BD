@@ -1,4 +1,3 @@
-
 # System Architecture
 
 ## 1. Overview
@@ -23,6 +22,10 @@ The frontend will provide interfaces for citizens and authorities.
 
 The backend will manage communication between the frontend, database, file storage, and AI processing components.
 
+**Selected technologies:**
+- Programming language: Python.
+- Backend framework: FastAPI.
+
 Proposed responsibilities:
 
 - User registration and authentication.
@@ -30,8 +33,6 @@ Proposed responsibilities:
 - API development.
 - Data validation and processing.
 - Communication with AI components.
-
-Python will be considered for backend development. The specific framework is yet to be decided.
 
 ### 2.3 Database and File Storage Layer
 
@@ -46,6 +47,8 @@ Expected data includes:
 - Uploaded photographs.
 - Report status and related information.
 
+PostgreSQL has been selected as the planned relational database. PostGIS will be evaluated for geospatial data management.
+
 ### 2.4 AI Processing Layer
 
 The AI processing layer is intended to analyze submitted reports and generate useful information.
@@ -57,7 +60,7 @@ Potential capabilities include:
 - Identification of recurring urban problems.
 - Geographical hotspot analysis.
 
-The final AI capabilities will be determined during the research and development phase.
+The final AI capabilities and models will be determined during the research and development phase.
 
 ### 2.5 Insights and Visualization Layer
 
@@ -80,4 +83,8 @@ This layer will present analyzed information through dashboards and visualizatio
 
 ## 4. Architecture Status
 
-This document describes the proposed system architecture. Specific technologies, frameworks, database systems, and AI models will be selected during the design and development phases.
+This document describes the proposed system architecture.
+
+Python and FastAPI have been selected for backend development, while PostgreSQL is the planned relational database. PostGIS and the AI/ML components will be evaluated during research and development.
+
+The detailed implementation of the architecture will evolve as the project progresses.
